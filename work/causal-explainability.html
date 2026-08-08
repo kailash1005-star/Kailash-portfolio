@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Causal explainability for ML decisions — Kailash Selvan</title>
+<meta name="description" content="Master's thesis: counterfactual explanations extended to the multi class case, mapped onto regulatory obligations.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kailash Selvan">
+<meta property="og:title" content="Causal explainability for ML decisions — Kailash Selvan">
+<meta property="og:description" content="Master's thesis: counterfactual explanations extended to the multi class case, mapped onto regulatory obligations.">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="progress"></div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="glow"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">KS</span>
+      <span class="brand-text">
+        <strong>Kailash Selvan</strong>
+        <em>Data &amp; AI automation</em>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navlinks" aria-label="Sections">
+      <a href="../index.html#services">Services</a>
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#stack">Stack</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+
+    <div class="nav-cta">
+      <a class="btn btn-ghost btn-sm" href="../cv.pdf" download>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4.5 7L8 10.5 11.5 7M2 13.5h12"
+          stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        CV
+      </a>
+      <a class="btn btn-solid btn-sm" href="../index.html#contact">Start a project</a>
+      <button class="nav-toggle" id="navtoggle" aria-expanded="false" aria-controls="navlinks" aria-label="Menu">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="case" id="main">
+  <div class="case-hero">
+    <p class="eyebrow rv">Master's thesis · Frankfurt School · 2026</p>
+    <h1 class="rv">Explaining a model in terms of cause, not correlation</h1>
+    <p class="lede rv" data-d="1">When a model declines an application, the person affected is entitled to know why, and increasingly so is a regulator. Most explanation methods answer a different question than the one being asked. My thesis worked on closing that gap.</p>
+  </div>
+
+  <div class="case-cover rv" data-d="2">
+    <div class="frame"><svg viewBox="0 0 900 290" aria-hidden="true">
+  <g stroke="rgba(20,22,26,0.189)" fill="none" stroke-width="1.2">
+    <path d="M150 96 L300 70 M150 96 L282 172 M300 70 L470 124 M282 172 L470 124
+             M470 124 L640 84 M470 124 L640 190"/>
+  </g>
+  <g fill="#FFFFFF" stroke="rgba(217,131,36,0.625)" stroke-width="1.3">
+    <circle cx="150" cy="96" r="19"/><circle cx="300" cy="70" r="19"/><circle cx="282" cy="172" r="19"/>
+  </g>
+  <circle cx="470" cy="124" r="27" fill="rgba(217,131,36,0.1)" stroke="#D98324" stroke-width="1.6"/>
+  <circle cx="470" cy="124" r="27" fill="none" stroke="#D98324" opacity=".45">
+    <animate attributeName="r" values="27;62;27" dur="4.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".45;0;.45" dur="4.4s" repeatCount="indefinite"/>
+  </circle>
+  <g fill="#FFFFFF" stroke="rgba(13,148,136,0.688)" stroke-width="1.3">
+    <circle cx="640" cy="84" r="17"/><circle cx="640" cy="190" r="17"/>
+  </g>
+  <g fill="rgba(217,131,36,1)">
+    <circle cx="150" cy="96" r="5" class="blip"/><circle cx="300" cy="70" r="5" class="blip" style="animation-delay:.5s"/>
+    <circle cx="282" cy="172" r="5" class="blip" style="animation-delay:1s"/><circle cx="470" cy="124" r="6" class="blip" style="animation-delay:1.5s"/>
+  </g>
+  <g fill="rgba(13,148,136,1)">
+    <circle cx="640" cy="84" r="4.5" class="blip" style="animation-delay:2s"/>
+    <circle cx="640" cy="190" r="4.5" class="blip" style="animation-delay:2.3s"/>
+  </g>
+  <g stroke="rgba(13,148,136,0.438)" fill="none" stroke-dasharray="4 6">
+    <path d="M700 84 H830 M700 190 H830"/>
+  </g>
+  <g font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B7280" letter-spacing="1">
+    <text x="122" y="140">FEATURES</text><text x="428" y="182">MODEL</text>
+    <text x="756" y="72">DECISION</text><text x="756" y="178">EXPLANATION</text>
+  </g>
+</svg></div>
+  </div>
+
+  <div class="facts rv" data-d="3">
+    <div><span>Institution</span><strong>Frankfurt School</strong></div>
+    <div><span>Year</span><strong>2026</strong></div>
+    <div><span>Methods</span><strong>LEWIS, SHAP, DirectLiNGAM, PC</strong></div>
+    <div><span>Model</span><strong>CatBoost classifier</strong></div>
+  </div>
+
+  <div class="case-body">
+    <section class="rv">
+      <h2>The question</h2>
+      <p>Standard attribution methods tell you which features moved together with the outcome. That is a genuine answer, but it is not the answer people think they are getting. When someone asks why a decision went against them, they are asking what would have had to be different, which is a causal question.</p>
+      <figure class="diagram"><svg viewBox="0 0 820 200">
+  <g font-family="IBM Plex Mono, monospace" font-size="10" fill="#6B7280">
+    <text x="40" y="28">CORRELATIONAL</text><text x="440" y="28">CAUSAL</text>
+  </g>
+  <g stroke="rgba(20,22,26,0.189)" fill="none" stroke-dasharray="4 6">
+    <path d="M410 20 V180"/>
+  </g>
+  <g fill="none" stroke="rgba(20,22,26,0.216)">
+    <circle cx="90" cy="88" r="16"/><circle cx="180" cy="60" r="16"/><circle cx="180" cy="118" r="16"/>
+    <circle cx="290" cy="88" r="18"/>
+  </g>
+  <g stroke="rgba(20,22,26,0.216)" fill="none">
+    <path d="M106 84 L164 64 M106 94 L164 114 M198 64 L272 84 M198 114 L272 94"/>
+  </g>
+  <g fill="none" stroke="rgba(217,131,36,0.688)">
+    <circle cx="490" cy="88" r="16"/><circle cx="580" cy="60" r="16"/><circle cx="580" cy="118" r="16"/>
+    <circle cx="690" cy="88" r="18"/>
+  </g>
+  <g stroke="#D98324" stroke-width="1.4" fill="none" class="flow">
+    <path d="M506 84 L564 64 M506 94 L564 114 M598 64 L672 84 M598 114 L672 94"/>
+  </g>
+  <g font-family="IBM Plex Sans, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">
+    <text x="190" y="166">what moves together</text>
+    <text x="590" y="166">what would change the outcome</text>
+  </g>
+</svg><figcaption>Figure 1 — correlational attribution answers what moves together; causal attribution answers what would change the outcome</figcaption></figure>
+      <blockquote class="pull">A feature can dominate an explanation and still be something the applicant could change without changing the decision at all.</blockquote>
+    </section>
+    <section class="rv">
+      <h2>What I built</h2>
+      <h3>Extending the method to multiple classes</h3>
+      <p>The counterfactual explanation framework I worked from handled the binary case. Real decisions are usually not binary, so I extended it to the multi class setting, where the question becomes not just why not the other outcome, but why this outcome rather than each of the alternatives.</p>
+      <h3>Causal discovery pipeline</h3>
+      <p>Causal explanation needs a causal structure, and in practice nobody hands you one. I built a discovery pipeline using DirectLiNGAM and the PC algorithm to infer that structure from the data, then grounded the explanations in interventional and counterfactual reasoning on top of it.</p>
+      <h3>Comparison against correlational attribution</h3>
+      <p>I trained a CatBoost classifier with time series aware hyperparameter search and compared causal attributions against SHAP on the same model. The disagreements are the interesting part: cases where a feature carries a large correlational weight and almost no causal weight are exactly the cases where a correlational explanation misleads.</p>
+    </section>
+    <section class="rv">
+      <h2>Mapping onto regulation</h2>
+      <p>The final piece was an automated compliance report that maps model outputs to obligations under the EU AI Act, and to financial supervisory and market conduct requirements. The point was to show that the gap between an explanation a data scientist finds satisfying and one that meets a regulatory standard is real, and can be closed systematically rather than by hand.</p>
+      <p>This is the part I expect to matter most in practice. The regulation is arriving faster than the tooling for complying with it.</p>
+    </section>
+    <section class="rv">
+      <h2>Why it matters to my client work</h2>
+      <p>The thesis is academic, but the habit it built is not. When I put a model into a business process now, I ask early what happens when someone challenges an output, and whether the system can answer that challenge with something more than a feature importance chart.</p>
+      <p>In the invoice automation work this shows up directly. Every decision the reconciliation agent takes can be traced back to the specific comparison that produced it, which is the operational version of the same idea.</p>
+    </section>
+    <section class="rv">
+      <h2>Limitations</h2>
+      <p>Causal discovery from observational data rests on assumptions that are rarely fully satisfied, and the algorithms disagree with each other more often than the literature makes obvious. The honest position is that this produces a better explanation than a purely correlational one, not a true one.</p>
+      <p>The compliance mapping is also a reading of the obligations, not a legal opinion. It is a tool for engineers to find gaps early, and it does not replace anyone qualified to interpret the regulation.</p>
+    </section>
+  </div>
+
+  <div class="nextlink">
+    <a href="procure-to-pay.html">
+      <div><span class="lab">Next case study</span><h3>Procure to pay, automated</h3></div>
+      <span class="more">→</span>
+    </a>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="shell">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark">KS</span>
+          <span class="brand-text">
+            <strong>Kailash Selvan</strong>
+            <em>Data &amp; AI automation</em>
+          </span>
+        </a>
+        <p>Freelance data engineering and AI automation, based in Frankfurt am Main and working with clients across Germany.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Site</h4>
+          <ul>
+            <li><a href="../index.html#services">Services</a></li>
+            <li><a href="../index.html#work">Case studies</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#stack">Stack</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Elsewhere</h4>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/kailash-selvan-337266178/">LinkedIn</a></li>
+            <li><a href="https://github.com/kailash1005-star">GitHub</a></li>
+            <li><a href="../cv.pdf" download>Download CV</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="../impressum.html">Impressum</a></li>
+            <li><a href="../datenschutz.html">Datenschutz</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; 2026 Kailash Selvan</span>
+      <span>Frankfurt am Main, Germany</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../app.js"></script>
+</body>
+</html>

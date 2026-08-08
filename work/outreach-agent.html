@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cold outreach agent — Kailash Selvan</title>
+<meta name="description" content="An outreach system where nothing is sent without a person approving it.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kailash Selvan">
+<meta property="og:title" content="Cold outreach agent — Kailash Selvan">
+<meta property="og:description" content="An outreach system where nothing is sent without a person approving it.">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="progress"></div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="glow"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">KS</span>
+      <span class="brand-text">
+        <strong>Kailash Selvan</strong>
+        <em>Data &amp; AI automation</em>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navlinks" aria-label="Sections">
+      <a href="../index.html#services">Services</a>
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#stack">Stack</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+
+    <div class="nav-cta">
+      <a class="btn btn-ghost btn-sm" href="../cv.pdf" download>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4.5 7L8 10.5 11.5 7M2 13.5h12"
+          stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        CV
+      </a>
+      <a class="btn btn-solid btn-sm" href="../index.html#contact">Start a project</a>
+      <button class="nav-toggle" id="navtoggle" aria-expanded="false" aria-controls="navlinks" aria-label="Menu">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="case" id="main">
+  <div class="case-hero">
+    <p class="eyebrow rv">Case study · Agent with approval gates</p>
+    <h1 class="rv">Outreach at scale, with a person still in charge</h1>
+    <p class="lede rv" data-d="1">Automated outreach usually means volume without judgement, and it shows. I built an agent that does the research and the drafting, then stops and waits for a person to approve every message before it is sent.</p>
+  </div>
+
+  <div class="case-cover rv" data-d="2">
+    <div class="frame"><svg viewBox="0 0 900 290" aria-hidden="true">
+  <g stroke="rgba(20,22,26,0.162)" fill="none">
+    <rect x="70" y="112" width="128" height="86" rx="3"/><path d="M70 112l64 46 64-46"/>
+  </g>
+  <path d="M212 155 C300 155 300 88 388 88" stroke="#D98324" stroke-width="1.5" fill="none" class="flow"/>
+  <path d="M212 155 C300 155 300 222 388 222" stroke="rgba(20,22,26,0.189)" stroke-width="1.4"
+        fill="none" stroke-dasharray="4 6"/>
+  <g>
+    <rect x="392" y="58" width="128" height="62" rx="3" fill="rgba(217,131,36,0.075)" stroke="rgba(217,131,36,0.562)"/>
+    <path d="M420 89l14 14 26-30" stroke="#D98324" stroke-width="2.6" fill="none" class="trace"/>
+    <rect x="392" y="190" width="128" height="62" rx="3" fill="none" stroke="rgba(20,22,26,0.189)"/>
+    <path d="M424 208l32 26M456 208l-32 26" stroke="rgba(20,22,26,0.297)" stroke-width="1.8"/>
+  </g>
+  <path d="M528 89h96" stroke="#0D9488" stroke-width="1.5" class="flow"/>
+  <g stroke="rgba(13,148,136,0.625)" fill="none">
+    <rect x="632" y="56" width="128" height="66" rx="3"/><path d="M632 56l64 46 64-46"/>
+  </g>
+  <g stroke="rgba(217,131,36,0.375)" fill="none" stroke-dasharray="3 5">
+    <path d="M696 128 C696 190 560 200 528 200"/>
+  </g>
+  <g font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B7280" letter-spacing="1">
+    <text x="70" y="234">LEAD</text><text x="392" y="42">APPROVED</text>
+    <text x="392" y="272">HELD</text><text x="632" y="40">SENT</text><text x="600" y="222">FOLLOW UP 3 / 7 / 14</text>
+  </g>
+</svg></div>
+  </div>
+
+  <div class="facts rv" data-d="3">
+    <div><span>Type</span><strong>Stateful agent</strong></div>
+    <div><span>Built with</span><strong>LangGraph, Microsoft Graph</strong></div>
+    <div><span>Cadence</span><strong>3 / 7 / 14 days</strong></div>
+    <div><span>Compliance</span><strong>Opt out honoured</strong></div>
+  </div>
+
+  <div class="case-body">
+    <section class="rv">
+      <h2>The constraint that shaped everything</h2>
+      <p>Outreach that reads as mass produced does damage that is hard to reverse. A recipient who marks one message as spam costs you the domain reputation that every future message depends on. So the design constraint was not throughput. It was that every message had to be worth receiving.</p>
+      <blockquote class="pull">Anything that removes the human from outreach eventually produces something you would not have signed your name to.</blockquote>
+    </section>
+    <section class="rv">
+      <h2>How it works</h2>
+      <figure class="diagram"><svg viewBox="0 0 820 200">
+  <g fill="none" stroke="rgba(20,22,26,0.203)">
+    <rect x="36" y="70" width="112" height="52" rx="2"/>
+    <rect x="204" y="70" width="112" height="52" rx="2"/>
+    <rect x="372" y="70" width="112" height="52" rx="2"/>
+    <rect x="540" y="70" width="112" height="52" rx="2"/>
+    <rect x="700" y="70" width="84" height="52" rx="2"/>
+  </g>
+  <g font-family="IBM Plex Sans, sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">
+    <text x="92" y="94">Discover</text><text x="260" y="94">Validate</text>
+    <text x="428" y="94">Draft</text><text x="596" y="94">Approve</text><text x="742" y="94">Send</text>
+  </g>
+  <g font-family="IBM Plex Mono, monospace" font-size="9" fill="#6B7280" text-anchor="middle">
+    <text x="92" y="112">imprint</text><text x="260" y="112">enrich</text>
+    <text x="428" y="112">per company</text><text x="596" y="112">human gate</text><text x="742" y="112">MS Graph</text>
+  </g>
+  <g stroke="#D98324" stroke-width="1.3" fill="none" class="flow">
+    <path d="M148 96h56M316 96h56M484 96h56M652 96h48"/>
+  </g>
+  <path d="M742 122 C742 168 428 176 428 130" stroke="rgba(13,148,136,0.625)" stroke-width="1.2"
+        fill="none" stroke-dasharray="4 6"/>
+  <text x="470" y="192" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#6B7280">A REPLY PAUSES THE SEQUENCE AUTOMATICALLY</text>
+  <circle cx="596" cy="60" r="4" fill="#D98324" class="blip"/>
+</svg><figcaption>Figure 1 — the approval gate sits between drafting and sending, not after</figcaption></figure>
+      <h3>Discovery and validation</h3>
+      <p>The agent identifies companies that fit the profile, then validates them against their own public site imprint. That step catches a surprising amount: companies that have moved, merged, closed, or that never matched the profile in the first place.</p>
+      <h3>Drafting</h3>
+      <p>Each message is drafted against what the agent actually found about that company, not a template with a name substituted in. The difference is visible to the reader, which is the entire point.</p>
+      <h3>The approval gate</h3>
+      <p>Nothing sends automatically. A person sees the draft and the reasoning behind it, and approves, edits or rejects. This is the design decision I would defend hardest, because it is the one that keeps the output at a standard worth putting your name to.</p>
+      <h3>Sending and follow up</h3>
+      <p>Approved messages go out through Microsoft Graph on a three, seven and fourteen day cadence. A reply detection webhook pauses the sequence immediately, so nobody who has answered receives a follow up asking whether they saw the previous email.</p>
+    </section>
+    <section class="rv">
+      <h2>Reliability details</h2>
+      <h3>Dead letter queue</h3>
+      <p>Sends fail. Mailboxes are full, tokens expire, APIs rate limit. Failures land in a retry queue rather than vanishing, so a message is never silently lost and never sent twice.</p>
+      <h3>Full tracing</h3>
+      <p>Every model call is traced, so when a draft is wrong you can see the inputs that produced it. Without that, tuning an agent is guesswork.</p>
+      <h3>Compliance built in, not bolted on</h3>
+      <p>Opt out is honoured at the data layer, so a contact who has opted out cannot re-enter a sequence through a different route. Handling that in the sending logic alone would have left an obvious hole.</p>
+    </section>
+    <section class="rv">
+      <h2>What I would do differently</h2>
+      <p>I would batch the approval step. Reviewing drafts one at a time made the human gate the bottleneck. Presenting ten at once, grouped by how similar the reasoning is, would have kept the same standard at a fraction of the effort.</p>
+      <p>I would also track reply sentiment rather than just reply rate. A high reply rate made of annoyed responses is worse than a low one, and the metric as built could not tell the difference.</p>
+    </section>
+  </div>
+
+  <div class="nextlink">
+    <a href="content-agents.html">
+      <div><span class="lab">Next case study</span><h3>Content agent system</h3></div>
+      <span class="more">→</span>
+    </a>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="shell">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark">KS</span>
+          <span class="brand-text">
+            <strong>Kailash Selvan</strong>
+            <em>Data &amp; AI automation</em>
+          </span>
+        </a>
+        <p>Freelance data engineering and AI automation, based in Frankfurt am Main and working with clients across Germany.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Site</h4>
+          <ul>
+            <li><a href="../index.html#services">Services</a></li>
+            <li><a href="../index.html#work">Case studies</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#stack">Stack</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Elsewhere</h4>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/kailash-selvan-337266178/">LinkedIn</a></li>
+            <li><a href="https://github.com/kailash1005-star">GitHub</a></li>
+            <li><a href="../cv.pdf" download>Download CV</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="../impressum.html">Impressum</a></li>
+            <li><a href="../datenschutz.html">Datenschutz</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; 2026 Kailash Selvan</span>
+      <span>Frankfurt am Main, Germany</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../app.js"></script>
+</body>
+</html>

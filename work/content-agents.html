@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Content agent system — Kailash Selvan</title>
+<meta name="description" content="A hierarchical multi agent system where a lead agent delegates to seven specialists.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kailash Selvan">
+<meta property="og:title" content="Content agent system — Kailash Selvan">
+<meta property="og:description" content="A hierarchical multi agent system where a lead agent delegates to seven specialists.">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="progress"></div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="glow"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">KS</span>
+      <span class="brand-text">
+        <strong>Kailash Selvan</strong>
+        <em>Data &amp; AI automation</em>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navlinks" aria-label="Sections">
+      <a href="../index.html#services">Services</a>
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#stack">Stack</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+
+    <div class="nav-cta">
+      <a class="btn btn-ghost btn-sm" href="../cv.pdf" download>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4.5 7L8 10.5 11.5 7M2 13.5h12"
+          stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        CV
+      </a>
+      <a class="btn btn-solid btn-sm" href="../index.html#contact">Start a project</a>
+      <button class="nav-toggle" id="navtoggle" aria-expanded="false" aria-controls="navlinks" aria-label="Menu">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="case" id="main">
+  <div class="case-hero">
+    <p class="eyebrow rv">Case study · Hierarchical agents</p>
+    <h1 class="rv">Seven specialists and one agent to coordinate them</h1>
+    <p class="lede rv" data-d="1">Content work is not one task, it is a chain of them: deciding what to say, checking it is true, writing it, editing it, and reading what happened afterwards. I built a system where a manager agent delegates each of those to a specialist, and a person signs off every output.</p>
+  </div>
+
+  <div class="case-cover rv" data-d="2">
+    <div class="frame"><svg viewBox="0 0 900 290" aria-hidden="true">
+  <rect x="392" y="34" width="116" height="40" rx="3" fill="rgba(217,131,36,0.125)" stroke="#D98324" stroke-width="1.4"/>
+  <circle cx="450" cy="54" r="5" fill="#D98324" class="blip"/>
+  <g stroke="rgba(20,22,26,0.162)" fill="none">
+    <path d="M450 74 V110 M110 110 H790 M110 110 V142 M223 110 V142 M337 110 V142 M450 110 V142
+             M563 110 V142 M677 110 V142 M790 110 V142"/>
+  </g>
+  <g fill="#FFFFFF" stroke="rgba(217,131,36,0.562)">
+    <rect x="82" y="142" width="56" height="46" rx="2"/><rect x="195" y="142" width="56" height="46" rx="2"/>
+    <rect x="309" y="142" width="56" height="46" rx="2"/><rect x="422" y="142" width="56" height="46" rx="2"/>
+    <rect x="535" y="142" width="56" height="46" rx="2"/><rect x="649" y="142" width="56" height="46" rx="2"/>
+    <rect x="762" y="142" width="56" height="46" rx="2"/>
+  </g>
+  <g fill="rgba(217,131,36,0.875)">
+    <circle cx="110" cy="165" r="4" class="blip"/><circle cx="223" cy="165" r="4" class="blip" style="animation-delay:.2s"/>
+    <circle cx="337" cy="165" r="4" class="blip" style="animation-delay:.4s"/><circle cx="450" cy="165" r="4" class="blip" style="animation-delay:.6s"/>
+    <circle cx="563" cy="165" r="4" class="blip" style="animation-delay:.8s"/><circle cx="677" cy="165" r="4" class="blip" style="animation-delay:1s"/>
+    <circle cx="790" cy="165" r="4" class="blip" style="animation-delay:1.2s"/>
+  </g>
+  <path d="M110 188 C110 232 340 244 340 244 M790 188 C790 232 560 244 560 244"
+        stroke="rgba(13,148,136,0.375)" fill="none"/>
+  <rect x="340" y="228" width="220" height="34" rx="2" fill="none" stroke="rgba(13,148,136,0.625)"/>
+  <g font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#6B7280" letter-spacing="1">
+    <text x="382" y="24">MANAGER AGENT</text><text x="366" y="284">HUMAN APPROVAL GATE</text>
+  </g>
+</svg></div>
+  </div>
+
+  <div class="facts rv" data-d="3">
+    <div><span>Type</span><strong>Hierarchical agents</strong></div>
+    <div><span>Built with</span><strong>CrewAI, FastAPI, Next.js</strong></div>
+    <div><span>Storage</span><strong>Document DB, vector search</strong></div>
+    <div><span>Gate</span><strong>Approval on every post</strong></div>
+  </div>
+
+  <div class="case-body">
+    <section class="rv">
+      <h2>Why hierarchical</h2>
+      <p>A single agent told to plan, research, write, edit and analyse produces mediocre work at every stage. Each of those steps wants different instructions, a different tolerance for invention, and a different definition of finished.</p>
+      <p>So the system has a manager agent that owns the plan and delegates. Seven specialists sit under it: strategist, researcher, ghostwriter, editor, designer, engagement scout and analyst. Each has a narrow brief and can be tuned without disturbing the others.</p>
+      <figure class="diagram"><svg viewBox="0 0 820 180">
+  <g fill="none" stroke="rgba(20,22,26,0.189)">
+    <rect x="30" y="52" width="102" height="44" rx="2"/><rect x="146" y="52" width="102" height="44" rx="2"/>
+    <rect x="262" y="52" width="102" height="44" rx="2"/><rect x="378" y="52" width="102" height="44" rx="2"/>
+    <rect x="494" y="52" width="102" height="44" rx="2"/><rect x="610" y="52" width="102" height="44" rx="2"/>
+    <rect x="726" y="52" width="72" height="44" rx="2"/>
+  </g>
+  <g font-family="IBM Plex Sans, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">
+    <text x="81" y="79">Strategist</text><text x="197" y="79">Researcher</text><text x="313" y="79">Ghostwriter</text>
+    <text x="429" y="79">Editor</text><text x="545" y="79">Designer</text><text x="661" y="79">Scout</text><text x="762" y="79">Analyst</text>
+  </g>
+  <path d="M30 34 H798" stroke="rgba(217,131,36,0.5)" stroke-width="1.2" class="flow"/>
+  <g fill="rgba(217,131,36,0.75)">
+    <circle cx="81" cy="34" r="3" class="blip"/><circle cx="197" cy="34" r="3" class="blip" style="animation-delay:.2s"/>
+    <circle cx="313" cy="34" r="3" class="blip" style="animation-delay:.4s"/><circle cx="429" cy="34" r="3" class="blip" style="animation-delay:.6s"/>
+    <circle cx="545" cy="34" r="3" class="blip" style="animation-delay:.8s"/><circle cx="661" cy="34" r="3" class="blip" style="animation-delay:1s"/>
+    <circle cx="762" cy="34" r="3" class="blip" style="animation-delay:1.2s"/>
+  </g>
+  <path d="M30 116 H798" stroke="rgba(13,148,136,0.5)" stroke-width="1.2" stroke-dasharray="4 6"/>
+  <text x="286" y="152" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#6B7280">EVERY OUTPUT PASSES APPROVAL BEFORE PUBLICATION</text>
+</svg><figcaption>Figure 1 — the manager assigns work along the top path, results return along the bottom</figcaption></figure>
+      <blockquote class="pull">The value of splitting the roles is not that each agent is smarter. It is that each one can be fixed on its own.</blockquote>
+    </section>
+    <section class="rv">
+      <h2>Grounding and no fabrication</h2>
+      <p>The researcher agent retrieves from a document store with vector search, and the ghostwriter can only write from what the researcher returned. If a claim has no source behind it, the system is designed to leave it out rather than fill the gap.</p>
+      <p>This is the single most important constraint in the build. A content system that invents a plausible statistic is worse than no system at all, because the failure is invisible until someone checks.</p>
+    </section>
+    <section class="rv">
+      <h2>The human gate</h2>
+      <p>Every post passes an approval step before it goes anywhere. The reviewer sees the draft alongside the sources the researcher pulled, so approval is an informed decision rather than a rubber stamp.</p>
+      <p>Full tracing runs underneath. When an output is wrong you can walk back through which agent produced what and on what basis, which turns a vague complaint about quality into a specific fixable problem.</p>
+    </section>
+    <section class="rv">
+      <h2>Built on official interfaces</h2>
+      <p>The system uses the platform API rather than scraping. That was a deliberate choice: scraping is fragile, it breaks without warning when a page changes, and it puts the account at risk. Using the official interface meant accepting tighter limits in exchange for something that keeps working.</p>
+    </section>
+    <section class="rv">
+      <h2>What I would do differently</h2>
+      <p>Seven agents is probably two too many. The designer and editor roles overlapped in practice, and the engagement scout could have been a scheduled job rather than an agent. I would start with four and add only where a real distinction appears.</p>
+      <p>I would also give the manager agent an explicit budget. Without one it occasionally spent far more on a low value task than the task warranted, which only became visible in the monthly numbers.</p>
+    </section>
+  </div>
+
+  <div class="nextlink">
+    <a href="causal-explainability.html">
+      <div><span class="lab">Next case study</span><h3>Causal explainability for ML decisions</h3></div>
+      <span class="more">→</span>
+    </a>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="shell">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark">KS</span>
+          <span class="brand-text">
+            <strong>Kailash Selvan</strong>
+            <em>Data &amp; AI automation</em>
+          </span>
+        </a>
+        <p>Freelance data engineering and AI automation, based in Frankfurt am Main and working with clients across Germany.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Site</h4>
+          <ul>
+            <li><a href="../index.html#services">Services</a></li>
+            <li><a href="../index.html#work">Case studies</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#stack">Stack</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Elsewhere</h4>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/kailash-selvan-337266178/">LinkedIn</a></li>
+            <li><a href="https://github.com/kailash1005-star">GitHub</a></li>
+            <li><a href="../cv.pdf" download>Download CV</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="../impressum.html">Impressum</a></li>
+            <li><a href="../datenschutz.html">Datenschutz</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; 2026 Kailash Selvan</span>
+      <span>Frankfurt am Main, Germany</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../app.js"></script>
+</body>
+</html>
